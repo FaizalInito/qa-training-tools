@@ -2,7 +2,7 @@
   "name": "qa-training-tools",
   "private": true,
   "type": "module",
-  "description": "TRAINING practice tools for QA intern assessment (Visitor Pass, more to come)",
+  "description": "TRAINING practice tools for QA intern assessment (Visitor Pass, Stock Keeper, Doc Control)",
   "engines": { "node": ">=20" },
   "scripts": { "local": "LOCAL_SQLITE=./local.db node server.js" },
   "dependencies": { "@neondatabase/serverless": "^1.0.0" }
