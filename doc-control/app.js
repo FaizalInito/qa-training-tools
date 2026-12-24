@@ -139,6 +139,13 @@ const SEED_DOCS = [
   { number: 'SOP-0004', type: 'SOP', title: 'Disposal of laboratory waste', rev: 'B', status: 'Effective', file: 'SOP-0004_waste_revB.pdf', size: 362000, age: 120, reviewers: [['rev1', 'Reviewed']], approver: 'appr', eff: (t) => addDays(t, -100) },
   { number: 'WI-0002', type: 'Work Instruction', title: 'Labelling of samples', rev: 'A', status: 'Effective', file: 'WI-0002_labelling.pdf', size: 150000, age: 740, reviewers: [['rev1', 'Reviewed']], approver: 'appr', eff: (t) => addDays(addYears(t, -2), 20) },
   { number: 'FRM-0002', type: 'Form', title: 'Visitor log form', rev: 'C', status: 'Effective', file: 'FRM-0002_visitor_log_revC.pdf', size: 88000, age: 760, reviewers: [['rev1', 'Reviewed']], approver: 'appr', eff: (t) => addDays(addYears(t, -2), -5) },
+  // Revision limits (DC-12): N is followed by P, and Z is the last revision.
+  { number: 'WI-0003', type: 'Work Instruction', title: 'Storage of reagents', rev: 'N', status: 'Effective', file: 'WI-0003_reagent_storage_revN.pdf', size: 175000, age: 220, reviewers: [['rev1', 'Reviewed']], approver: 'appr', eff: (t) => addDays(t, -200) },
+  { number: 'FRM-0003', type: 'Form', title: 'Equipment checklist', rev: 'Z', status: 'Effective', file: 'FRM-0003_equipment_checklist_revZ.pdf', size: 91000, age: 170, reviewers: [['rev1', 'Reviewed']], approver: 'appr', eff: (t) => addDays(t, -150) },
+  // Periodic review limits (DC-19) on the day of the reset: due in exactly 30 days, in 31 days, and today.
+  { number: 'SOP-0005', type: 'SOP', title: 'Hand washing in the laboratory', rev: 'A', status: 'Effective', file: 'SOP-0005_hand_washing.pdf', size: 142000, age: 745, reviewers: [['rev1', 'Reviewed']], approver: 'appr', eff: (t) => addDays(addYears(t, -2), 30) },
+  { number: 'SOP-0006', type: 'SOP', title: 'Use of the fume hood', rev: 'A', status: 'Effective', file: 'SOP-0006_fume_hood.pdf', size: 208000, age: 745, reviewers: [['rev1', 'Reviewed']], approver: 'appr', eff: (t) => addDays(addYears(t, -2), 31) },
+  { number: 'SOP-0007', type: 'SOP', title: 'Receiving of samples', rev: 'A', status: 'Effective', file: 'SOP-0007_receiving_samples.pdf', size: 199000, age: 745, reviewers: [['rev1', 'Reviewed']], approver: 'appr', eff: (t) => addYears(t, -2) },
 ];
 
 export async function resetWorkspace(ws) {
